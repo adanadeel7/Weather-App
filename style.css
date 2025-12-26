@@ -12,20 +12,22 @@
     justify-content: center;
     align-items: center;
     padding-top: 15px;
-    padding-bottom: 15px;
+    padding-bottom: 20px;
     background-color: #198754;
     color: white;
     height: 100%;
     width: 100%;
     font-weight: 1000px;
+    
 }
 
 .input { 
     font-weight: 700;
     display: flex;
-    justify-content: center;
-    align-items: center;
-    
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 20px;
+    width: 100%;
 
 }
 
@@ -55,7 +57,10 @@
     color: white;
     border-radius: 4px;
     margin-left: 20px; 
-    
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 30px;
+    padding-right: 630px;
 }
 
 
@@ -84,7 +89,6 @@
 }
 
 .heading2 { 
-    padding-left: 20px;
     font-weight: bold;
     font-size: 10px;
     font-family: 'Open Sans', sans-serif;
@@ -93,5 +97,109 @@
 
 .inputbar { 
     margin-left: 20px;
-    margin-top: 10px;
+}
+
+.heading { 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.day { 
+    display: flex;
+    align-items: center;
+    justify-content:right;
+}
+
+.temperature { 
+    font-size: 10px;
+    padding-top: 5px;
+    display: flex;
+    
+}
+
+.wind { 
+    font-size: 10px;
+    padding-top: 5px;
+
+}
+
+.humidity { 
+    font-size: 10px;
+    padding-top: 5px;
+
+}
+
+.day1 { 
+    margin-right: 45px;
+    background-color: #6c757d;
+    border-radius: 5px;
+    color: white;
+    padding-left: 10px;
+    padding-right: 35px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    
+}
+
+.day2 { 
+    padding-right: 35px;
+    margin-right: 45px;
+    background-color: #6c757d;
+    border-radius: 5px;
+    color: white;
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    
+}
+
+.day3 { 
+    padding-right: 35px;
+    margin-right: 45px;
+    background-color: #6c757d;
+    border-radius: 5px;
+    color: white;
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    
+}
+
+.day4 { 
+    padding-right: 35px;
+    margin-right: 45px;    
+    background-color: #6c757d;
+    border-radius: 5px;
+    color: white;
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    
+}
+
+.day5 { 
+    padding-right: 35px;
+    margin-right: 45px;
+    background-color: #6c757d;
+    border-radius: 5px;
+    color: white;
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    
+}
+
+.heading3 { 
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    font-size: 10px;
+    font-weight: 100px;
+    padding-left: 405px;
+    padding-bottom: 20px;
 }
