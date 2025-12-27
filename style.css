@@ -17,7 +17,7 @@
     color: white;
     height: 100%;
     width: 100%;
-    font-weight: 1000px;
+    font-weight: 100px;
     
 }
 
@@ -54,13 +54,14 @@
 
 .report { 
     background-color: #198754 ;
+    width: 100%;
     color: white;
     border-radius: 4px;
     margin-left: 20px; 
     padding-top: 30px;
     padding-bottom: 30px;
     padding-left: 30px;
-    padding-right: 630px;
+    text-align: left;
 }
 
 
@@ -85,7 +86,7 @@
 .mainbody { 
     display: flex;
     align-items: center;
-    justify-content:left;
+    justify-content:flex-start;
 }
 
 .heading2 { 
@@ -108,7 +109,7 @@
 .day { 
     display: flex;
     align-items: center;
-    justify-content:right;
+    justify-content:flex-end;
 }
 
 .temperature { 
@@ -130,17 +131,16 @@
 
 }
 
-.day1 { 
-    margin-right: 45px;
+.days{ 
+
     background-color: #6c757d;
     border-radius: 5px;
     color: white;
-    padding-left: 10px;
-    padding-right: 35px;
-    padding-top: 25px;
-    padding-bottom: 25px;
-    
+    padding: 25px 20px; 
+    margin-right: 15px;
+    flex: 1; 
 }
+
 
 .day2 { 
     padding-right: 35px;
@@ -196,10 +196,19 @@
 
 .heading3 { 
     display: flex;
-    justify-content: left;
+    justify-content: center;
     align-items: center;
     font-size: 10px;
-    font-weight: 100px;
-    padding-left: 405px;
+    font-weight: bold;
     padding-bottom: 20px;
+}
+
+#day1 { 
+    margin-left: 10px;
+}
+
+.wind { 
+    display: flex;
+    justify-content: left;
+    align-items: center;
 }
